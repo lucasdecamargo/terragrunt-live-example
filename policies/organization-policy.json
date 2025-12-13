@@ -1,0 +1,39 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AWSOrganizationsFullAccessCreateSLR",
+      "Effect": "Allow",
+      "Action": "iam:CreateServiceLinkedRole",
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "iam:AWSServiceName": "organizations.amazonaws.com"
+        }
+      }
+    },
+    {
+      "Sid": "OrganizationsManagement",
+      "Effect": "Allow",
+      "Action": [
+        "organizations:AttachPolicy",
+        "organizations:CreateOrganization",
+        "organizations:CreatePolicy",
+        "organizations:DeleteOrganization",
+        "organizations:DeletePolicy",
+        "organizations:DescribeOrganization",
+        "organizations:DescribePolicy",
+        "organizations:DetachPolicy",
+        "organizations:EnableAWSServiceAccess",
+        "organizations:EnablePolicyType",
+        "organizations:ListAWSServiceAccessForOrganization",
+        "organizations:ListAccounts",
+        "organizations:ListRoots",
+        "organizations:ListTagsForResource",
+        "organizations:ListTargetsForPolicy",
+        "organizations:TagResource"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
